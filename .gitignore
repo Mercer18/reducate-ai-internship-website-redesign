@@ -1,0 +1,11 @@
+.next
+node_modules
+.env*.local
+out
+dist
+coverage
+.vercel
+next-dev.out.log
+next-dev.err.log
+desktop*.png
+mobile*.png
