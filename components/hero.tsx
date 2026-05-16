@@ -12,7 +12,7 @@ export function Hero() {
             Future-ready university experience
           </div>
 
-          <h1 className="display-font text-balance mt-6 break-words text-4xl leading-none text-ink sm:text-5xl lg:text-6xl xl:text-7xl">
+          <h1 className="display-font text-balance mt-6 break-words text-3xl leading-tight text-ink sm:text-5xl lg:text-6xl xl:text-7xl">
             Learn beyond books. Build beyond expectations.
           </h1>
 
@@ -37,11 +37,11 @@ export function Hero() {
             </a>
           </div>
 
-          <div className="mt-10 grid max-w-xl grid-cols-1 gap-3 sm:grid-cols-3">
+          <div className="mt-10 grid max-w-xl grid-cols-3 gap-2 sm:gap-3">
             {heroStats.map((stat) => (
-              <div key={stat.label} className="glass-panel rounded-3xl p-4">
-                <p className="display-font text-3xl text-ink">{stat.value}</p>
-                <p className="mt-1 text-xs font-semibold uppercase text-ink/50">
+              <div key={stat.label} className="glass-panel rounded-3xl p-3 sm:p-4">
+                <p className="display-font text-2xl text-ink sm:text-3xl">{stat.value}</p>
+                <p className="mt-1 text-[10px] font-semibold uppercase text-ink/50 sm:text-xs">
                   {stat.label}
                 </p>
               </div>

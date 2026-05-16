@@ -32,13 +32,14 @@ export function Campus() {
                 src={campusImages[0].src}
                 alt={campusImages[0].alt}
                 fill
+                loading="eager"
                 className="object-cover"
               />
             </div>
             <div className="grid gap-4">
               {campusImages.slice(1).map((image) => (
                 <div key={image.src} className="relative min-h-[172px] overflow-hidden rounded-[2rem]">
-                  <Image src={image.src} alt={image.alt} fill className="object-cover" />
+                  <Image src={image.src} alt={image.alt} fill loading="eager" className="object-cover" />
                 </div>
               ))}
             </div>
